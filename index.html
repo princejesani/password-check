@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Password Checker | Secure Strength Analysis</title>
+    <meta name="description" content="A premium password strength analyzer with glassmorphism and real-time feedback.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons (using a CDN for ease) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="container">
+        <div class="card">
+            <h1>Prince Password Checker</h1>
+            <p class="subtitle">Secure your digital identity with a robust password</p>
+
+            <div class="input-group">
+                <input type="password" id="password-input" placeholder="Create your masterpiece..." autocomplete="new-password">
+                <button type="button" id="toggle-password" class="toggle-btn" aria-label="Toggle password visibility">
+                    <i class="fa-solid fa-eye"></i>
+                </button>
+            </div>
+
+            <div class="strength-text">
+                <span id="strength-label">Waiting...</span>
+                <span id="strength-percentage">0%</span>
+            </div>
+
+            <div class="strength-meter">
+                <div class="strength-bar" id="strength-bar"></div>
+            </div>
+
+            <ul class="requirements">
+                <li class="requirement" id="req-length">
+                    <i class="fa-solid fa-circle"></i> 8+ characters
+                </li>
+                <li class="requirement" id="req-upper">
+                    <i class="fa-solid fa-circle"></i> Uppercase (A-Z)
+                </li>
+                <li class="requirement" id="req-lower">
+                    <i class="fa-solid fa-circle"></i> Lowercase (a-z)
+                </li>
+                <li class="requirement" id="req-number">
+                    <i class="fa-solid fa-circle"></i> Numbers (0-9)
+                </li>
+                <li class="requirement" id="req-symbol">
+                    <i class="fa-solid fa-circle"></i> Special symbols (!@#$)
+                </li>
+                <li class="requirement" id="req-diverse">
+                    <i class="fa-solid fa-circle"></i> High Diversity
+                </li>
+            </ul>
+
+            <div class="hint">
+                <p>💡 Tip: Use a phrase with diverse symbols for maximum security.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
